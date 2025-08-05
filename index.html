@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hari Lakshmanan | VLSI Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* Reset & Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      font-family: 'Raleway', sans-serif;
+      background: #0e0f11;
+      color: #fff;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    /* Semiconductor background pattern */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: radial-gradient(#1f1f2b 1px, transparent 1px);
+      background-size: 40px 40px;
+      opacity: 0.06;
+      z-index: -1;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+      background: linear-gradient(to right, #1d1e22, #111);
+      box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    }
+
+    header h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 3rem;
+      letter-spacing: 2px;
+      color: #48e6e6;
+      animation: glow 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 10px #48e6e6;
+      }
+      to {
+        text-shadow: 0 0 20px #48e6e6, 0 0 30px #48e6e6;
+      }
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+      color: #aaa;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 20px;
+      background: #1b1c20;
+    }
+
+    nav a {
+      color: #48e6e6;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      border-left: 4px solid #48e6e6;
+      padding-left: 12px;
+    }
+
+    .about, .contact, .skills {
+      line-height: 1.8;
+      font-size: 1.1rem;
+    }
+
+    .skills ul {
+      list-style: none;
+      padding-left: 0;
+      margin-top: 10px;
+    }
+
+    .skills li {
+      background: #1f2228;
+      display: inline-block;
+      padding: 10px 20px;
+      margin: 6px;
+      border-radius: 20px;
+      border: 1px solid #48e6e6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #111;
+      color: #555;
+    }
+
+    /* Animations for scroll */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 1s ease, transform 1s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hari Lakshmanan</h1>
+    <p>Verification & Physical Design Engineer | Tamil Nadu, India | Fresher</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    <div class="about">
+      <p>I'm <strong>Hari Lakshmanan</strong>, born in 2007, and a passionate fresher in the VLSI domain from Tamil Nadu. I specialize in <strong>Verification Engineering</strong> and <strong>Physical Design</strong>, with a strong interest in the world of <strong>semiconductors</strong> and chip design. I strive to build clean, optimized, and testable silicon solutions for the future.</p>
+    </div>
+  </section>
+
+  <section id="skills" class="fade-in">
+    <h2>Skills</h2>
+    <div class="skills">
+      <ul>
+        <li>SystemVerilog</li>
+        <li>UVM</li>
+        <li>RTL Design</li>
+        <li>Physical Design Flow</li>
+        <li>DFT Basics</li>
+        <li>EDA Tools (Cadence, Synopsys)</li>
+        <li>Semiconductor Concepts</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="fade-in">
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>Email: <a href="mailto:harilakhsmanann2007@gmail.com" style="color:#48e6e6;">harilakhsmanann2007@gmail.com</a></p>
+      <p>Location: Tamil Nadu, India</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Hari Lakshmanan • VLSI Portfolio</p>
+  </footer>
+
+  <script>
+    // Scroll animation
+    const fadeEls = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    });
+    fadeEls.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
